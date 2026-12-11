@@ -85,8 +85,8 @@
         "136143584",
         "136143529",
         "136143402",
-        "136143075",
         "136143013",
+        "136143075",
         "136143165",
         "136142937",
         "114167079",
@@ -96,8 +96,8 @@
         "137694167",
         "137694704",
         "138208126",
-        "114167069",
         "138208121",
+        "114167069",
         "137635006",
         "137635025",
         "138633878",
@@ -125,14 +125,14 @@
           "url": "https://www.pokemonstore.co.kr/pages/product/product-detail.html?productNo=136143402"
         },
         {
-          "name": "포켓몬 카드 게임 틴 케이스 「디멘션 : 뮤&뮤츠」",
-          "productNo": "136143075",
-          "url": "https://www.pokemonstore.co.kr/pages/product/product-detail.html?productNo=136143075"
-        },
-        {
           "name": "포켓몬 카드 게임 덱 케이스 「디멘션 : 뮤&뮤츠」",
           "productNo": "136143013",
           "url": "https://www.pokemonstore.co.kr/pages/product/product-detail.html?productNo=136143013"
+        },
+        {
+          "name": "포켓몬 카드 게임 틴 케이스 「디멘션 : 뮤&뮤츠」",
+          "productNo": "136143075",
+          "url": "https://www.pokemonstore.co.kr/pages/product/product-detail.html?productNo=136143075"
         },
         {
           "name": "포켓몬 카드 게임 컬렉션 파일 「디멘션 : 뮤&뮤츠」",
@@ -180,14 +180,14 @@
           "url": "https://www.pokemonstore.co.kr/pages/product/product-detail.html?productNo=138208126"
         },
         {
-          "name": "포켓몬센터 포켓몬 카드 게임 카드 실드 「HISUI DAYS 주혜」",
-          "productNo": "114167069",
-          "url": "https://www.pokemonstore.co.kr/pages/product/product-detail.html?productNo=114167069"
-        },
-        {
           "name": "포켓몬 카드 게임 아크릴 카드 홀더 세트 「개굴닌자」",
           "productNo": "138208121",
           "url": "https://www.pokemonstore.co.kr/pages/product/product-detail.html?productNo=138208121"
+        },
+        {
+          "name": "포켓몬센터 포켓몬 카드 게임 카드 실드 「HISUI DAYS 주혜」",
+          "productNo": "114167069",
+          "url": "https://www.pokemonstore.co.kr/pages/product/product-detail.html?productNo=114167069"
         },
         {
           "name": "포켓몬 카드 게임 덱 케이스 「Spooky Flame」",
@@ -206,13 +206,13 @@
         }
       ],
       "category_no": "488339",
-      "checked_count": 236,
-      "last_checked_at": "2026-12-10T18:58:31.559836+00:00",
+      "checked_count": 237,
+      "last_checked_at": "2026-12-11T09:39:43.005074+00:00",
       "last_error": null,
-      "name": "카테고리 488339 총 236건 / 판매중 21건: 포켓몬 카드 게임 컬렉션 파일 「모험의 시작 : 피카츄·이상해씨·파이리·꼬부기」, 포켓몬 카드 게임 틴 케이스 「모험의 시작 : 피카츄·이상해씨·파이리·꼬부기」, 포켓몬 카드 게임 덱 케이스 「모험의 시작 : 피카츄·이상해씨·파이리·꼬부기」, 포켓몬 카드 게임 플레이매트 「모험의 시작 : 피카츄·이상해씨·파이리·꼬부기」, 포켓몬 카드 게임 틴 케이스 「디멘션 : 뮤&뮤츠」 외 16개",
+      "name": "카테고리 488339 총 237건 / 판매중 21건: 포켓몬 카드 게임 컬렉션 파일 「모험의 시작 : 피카츄·이상해씨·파이리·꼬부기」, 포켓몬 카드 게임 틴 케이스 「모험의 시작 : 피카츄·이상해씨·파이리·꼬부기」, 포켓몬 카드 게임 덱 케이스 「모험의 시작 : 피카츄·이상해씨·파이리·꼬부기」, 포켓몬 카드 게임 플레이매트 「모험의 시작 : 피카츄·이상해씨·파이리·꼬부기」, 포켓몬 카드 게임 덱 케이스 「디멘션 : 뮤&뮤츠」 외 16개",
       "status": "in_stock",
-      "total_count": 236
+      "total_count": 237
     }
   },
-  "updated_at": "2026-12-10T18:58:31.559863+00:00"
+  "updated_at": "2026-12-11T09:39:43.005095+00:00"
 }
