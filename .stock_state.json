@@ -79,7 +79,7 @@
       "status": "out_of_stock"
     },
     "https://www.pokemonstore.co.kr/pages/product/product-list.html?categoryNo=488339": {
-      "available_count": 28,
+      "available_count": 27,
       "available_product_nos": [
         "136143650",
         "136143584",
@@ -94,7 +94,6 @@
         "137694810",
         "137694836",
         "137694167",
-        "139149397",
         "137694704",
         "138208126",
         "138208121",
@@ -177,11 +176,6 @@
           "url": "https://www.pokemonstore.co.kr/pages/product/product-detail.html?productNo=137694167"
         },
         {
-          "name": "포켓몬 카드 게임 MEGA 확장팩 「파동시커」",
-          "productNo": "139149397",
-          "url": "https://www.pokemonstore.co.kr/pages/product/product-detail.html?productNo=139149397"
-        },
-        {
           "name": "포켓몬 카드 게임 카드 실드 「고풍에디션 괴력몬과 시라소몬」",
           "productNo": "137694704",
           "url": "https://www.pokemonstore.co.kr/pages/product/product-detail.html?productNo=137694704"
@@ -210,16 +204,21 @@
           "name": "포켓몬 카드 게임 덱 케이스 「Spooky Flame」",
           "productNo": "137635006",
           "url": "https://www.pokemonstore.co.kr/pages/product/product-detail.html?productNo=137635006"
+        },
+        {
+          "name": "포켓몬 카드 게임 카드 실드 프리미엄 「에브이 30th CELEBRATION」",
+          "productNo": "138633872",
+          "url": "https://www.pokemonstore.co.kr/pages/product/product-detail.html?productNo=138633872"
         }
       ],
       "category_no": "488339",
       "checked_count": 243,
-      "last_checked_at": "2026-12-23T17:37:53.849892+00:00",
+      "last_checked_at": "2026-12-23T22:15:02.168281+00:00",
       "last_error": null,
-      "name": "카테고리 488339 총 243건 / 판매중 28건: 포켓몬 카드 게임 컬렉션 파일 「모험의 시작 : 피카츄·이상해씨·파이리·꼬부기」, 포켓몬 카드 게임 틴 케이스 「모험의 시작 : 피카츄·이상해씨·파이리·꼬부기」, 포켓몬 카드 게임 덱 케이스 「모험의 시작 : 피카츄·이상해씨·파이리·꼬부기」, 포켓몬 카드 게임 플레이매트 「모험의 시작 : 피카츄·이상해씨·파이리·꼬부기」, 포켓몬 카드 게임 틴 케이스 「디멘션 : 뮤&뮤츠」 외 23개",
+      "name": "카테고리 488339 총 243건 / 판매중 27건: 포켓몬 카드 게임 컬렉션 파일 「모험의 시작 : 피카츄·이상해씨·파이리·꼬부기」, 포켓몬 카드 게임 틴 케이스 「모험의 시작 : 피카츄·이상해씨·파이리·꼬부기」, 포켓몬 카드 게임 덱 케이스 「모험의 시작 : 피카츄·이상해씨·파이리·꼬부기」, 포켓몬 카드 게임 플레이매트 「모험의 시작 : 피카츄·이상해씨·파이리·꼬부기」, 포켓몬 카드 게임 틴 케이스 「디멘션 : 뮤&뮤츠」 외 22개",
       "status": "in_stock",
       "total_count": 243
     }
   },
-  "updated_at": "2026-12-23T17:37:53.849918+00:00"
+  "updated_at": "2026-12-23T22:15:02.168299+00:00"
 }
