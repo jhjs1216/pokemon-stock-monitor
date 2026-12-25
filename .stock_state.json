@@ -89,8 +89,8 @@
         "136143013",
         "136143165",
         "136142937",
-        "114167079",
         "139149397",
+        "114167079",
         "137694998",
         "137694810",
         "137694836",
@@ -151,14 +151,14 @@
           "url": "https://www.pokemonstore.co.kr/pages/product/product-detail.html?productNo=136142937"
         },
         {
-          "name": "포켓몬센터 포켓몬 카드 게임 카드 실드 「HISUI DAYS 찬석」",
-          "productNo": "114167079",
-          "url": "https://www.pokemonstore.co.kr/pages/product/product-detail.html?productNo=114167079"
-        },
-        {
           "name": "포켓몬 카드 게임 MEGA 확장팩 「파동시커」",
           "productNo": "139149397",
           "url": "https://www.pokemonstore.co.kr/pages/product/product-detail.html?productNo=139149397"
+        },
+        {
+          "name": "포켓몬센터 포켓몬 카드 게임 카드 실드 「HISUI DAYS 찬석」",
+          "productNo": "114167079",
+          "url": "https://www.pokemonstore.co.kr/pages/product/product-detail.html?productNo=114167079"
         },
         {
           "name": "포켓몬 카드 게임 카드 실드 「고풍에디션 히스이 가디와 화살꼬빈」",
@@ -213,12 +213,12 @@
       ],
       "category_no": "488339",
       "checked_count": 243,
-      "last_checked_at": "2026-12-25T09:32:45.677254+00:00",
+      "last_checked_at": "2026-12-25T16:52:42.223798+00:00",
       "last_error": null,
       "name": "카테고리 488339 총 243건 / 판매중 27건: 포켓몬 카드 게임 컬렉션 파일 「모험의 시작 : 피카츄·이상해씨·파이리·꼬부기」, 포켓몬 카드 게임 틴 케이스 「모험의 시작 : 피카츄·이상해씨·파이리·꼬부기」, 포켓몬 카드 게임 덱 케이스 「모험의 시작 : 피카츄·이상해씨·파이리·꼬부기」, 포켓몬 카드 게임 플레이매트 「모험의 시작 : 피카츄·이상해씨·파이리·꼬부기」, 포켓몬 카드 게임 틴 케이스 「디멘션 : 뮤&뮤츠」 외 22개",
       "status": "in_stock",
       "total_count": 243
     }
   },
-  "updated_at": "2026-12-25T09:32:45.677278+00:00"
+  "updated_at": "2026-12-25T16:52:42.223815+00:00"
 }
